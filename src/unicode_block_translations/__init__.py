@@ -9,6 +9,10 @@ _TRANSLATIONS_DIR = resources.files(__package__).joinpath('translations')
 _translations = {}
 
 
+def _normalize_block_name(name: str) -> str:
+    return ''.join(name.lower().replace('-', '').replace('_', '').split())
+
+
 def _parse_translation(text: str) -> dict[str, str]:
     translation = {}
     for line in text.splitlines():
@@ -18,7 +22,7 @@ def _parse_translation(text: str) -> dict[str, str]:
 
         parts = line.split(':', 1)
         if len(parts) == 2:
-            translation[parts[0].strip()] = parts[1].strip()
+            translation[_normalize_block_name(parts[0].strip())] = parts[1].strip()
     return translation
 
 
@@ -37,4 +41,4 @@ def translate(
     else:
         translation = _parse_translation(_TRANSLATIONS_DIR.joinpath(f'{closest_language}.txt').read_text('utf-8'))
         _translations[closest_language] = translation
-    return translation.get(block_name, default)
+    return translation.get(_normalize_block_name(block_name), default)

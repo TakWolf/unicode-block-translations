@@ -31,6 +31,52 @@ def test_translate(block_name: str, zh_cn_name: str, zh_hk_name: str, zh_tw_name
     assert unicode_block_translations.translate(block_name, 'zh-tw') == zh_tw_name
 
 
+@pytest.mark.parametrize(
+    ('block_name', 'canonical_name'),
+    [
+        ('basic latin', 'Basic Latin'),
+        ('BasicLatin', 'Basic Latin'),
+        ('Basic  Latin', 'Basic Latin'),
+        ('Basic\tLatin', 'Basic Latin'),
+        ('Basic\r\nLatin', 'Basic Latin'),
+        ('Basic\u00a0Latin', 'Basic Latin'),
+        (' \tBASIC_-  latin\n', 'Basic Latin'),
+        ('CyrillicExtendedA', 'Cyrillic Extended-A'),
+        ('Cyrillic Extended A', 'Cyrillic Extended-A'),
+        ('cyrillic_extended_a', 'Cyrillic Extended-A'),
+        ('CYRILLIC--EXTENDED__A', 'Cyrillic Extended-A'),
+        ('\tCyrillic_ -Extended\n-A ', 'Cyrillic Extended-A'),
+    ],
+)
+@pytest.mark.parametrize(
+    'language',
+    [
+        'en',
+        'zh-CN',
+        'zh-HK',
+        'zh-TW',
+    ],
+)
+def test_translate_name_normalization(block_name: str, canonical_name: str, language: str) -> None:
+    expected = unicode_block_translations.translate(canonical_name, language)
+    assert expected is not None
+    assert unicode_block_translations.translate(block_name, language) == expected
+
+
+@pytest.mark.parametrize(
+    'block_name',
+    [
+        '',
+        ' \t\r\n-_',
+        'Basic.Latin',
+        'Basic Latin Extra',
+    ],
+)
+def test_unknown_normalized_name(block_name: str) -> None:
+    assert unicode_block_translations.translate(block_name, 'zh') is None
+    assert unicode_block_translations.translate(block_name, 'zh', 'Default Block Name') == 'Default Block Name'
+
+
 def test_no_translation() -> None:
     assert unicode_block_translations.translate('Not A Block Name', 'en') is None
     assert unicode_block_translations.translate('Not A Block Name', 'en', 'Default Block Name') == 'Default Block Name'
