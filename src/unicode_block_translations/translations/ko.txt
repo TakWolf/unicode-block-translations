@@ -1,0 +1,356 @@
+# Unicode: 18.0.0
+# ko
+
+Basic Latin: 기본 라틴 문자
+Latin-1 Supplement: 라틴-1 보충
+Latin Extended-A: 라틴 문자 확장-A
+Latin Extended-B: 라틴 문자 확장-B
+IPA Extensions: 국제 음성 기호 확장
+Spacing Modifier Letters: 간격 조정 수식 문자
+Combining Diacritical Marks: 조합용 발음 구별 기호
+Greek and Coptic: 그리스 문자 및 콥트 문자
+Cyrillic: 키릴 문자
+Cyrillic Supplement: 키릴 문자 보충
+Armenian: 아르메니아 문자
+Hebrew: 히브리 문자
+Arabic: 아랍 문자
+Syriac: 시리아 문자
+Arabic Supplement: 아랍 문자 보충
+Thaana: 타나 문자
+NKo: 응코 문자
+Samaritan: 사마리아 문자
+Mandaic: 만다이아 문자
+Syriac Supplement: 시리아 문자 보충
+Arabic Extended-B: 아랍 문자 확장-B
+Arabic Extended-A: 아랍 문자 확장-A
+Devanagari: 데바나가리 문자
+Bengali: 벵골 문자
+Gurmukhi: 구르무키 문자
+Gujarati: 구자라트 문자
+Oriya: 오리야 문자
+Tamil: 타밀 문자
+Telugu: 텔루구 문자
+Kannada: 칸나다 문자
+Malayalam: 말라얄람 문자
+Sinhala: 신할라 문자
+Thai: 타이 문자
+Lao: 라오 문자
+Tibetan: 티베트 문자
+Myanmar: 미얀마 문자
+Georgian: 조지아 문자
+Hangul Jamo: 한글 자모
+Ethiopic: 에티오피아 문자
+Ethiopic Supplement: 에티오피아 문자 보충
+Cherokee: 체로키 문자
+Unified Canadian Aboriginal Syllabics: 통합 캐나다 원주민 음절 문자
+Ogham: 오검 문자
+Runic: 룬 문자
+Tagalog: 타갈로그 문자
+Hanunoo: 하누누 문자
+Buhid: 부히드 문자
+Tagbanwa: 타그반와 문자
+Khmer: 크메르 문자
+Mongolian: 몽골 문자
+Unified Canadian Aboriginal Syllabics Extended: 통합 캐나다 원주민 음절 문자 확장
+Limbu: 림부 문자
+Tai Le: 타이 레 문자
+New Tai Lue: 신 타이 루에
+Khmer Symbols: 크메르 기호
+Buginese: 부기 문자
+Tai Tham: 란나 문자
+Combining Diacritical Marks Extended: 조합용 발음 구별 기호 확장
+Balinese: 발리 문자
+Sundanese: 순다 문자
+Batak: 바타크 문자
+Lepcha: 렙차 문자
+Ol Chiki: 올 치키 문자
+Cyrillic Extended-C: 키릴 문자 확장-C
+Georgian Extended: 조지아 문자 확장
+Sundanese Supplement: 순다 문자 보충
+Vedic Extensions: 베다 문자 확장
+Phonetic Extensions: 음성 기호 확장
+Phonetic Extensions Supplement: 음성 기호 확장 보충
+Combining Diacritical Marks Supplement: 조합용 발음 구별 기호 보충
+Latin Extended Additional: 라틴 문자 확장 추가
+Greek Extended: 그리스 문자 확장
+General Punctuation: 일반 문장 부호
+Superscripts and Subscripts: 위 첨자 및 아래 첨자
+Currency Symbols: 통화 기호
+Combining Diacritical Marks for Symbols: 기호용 조합 발음 구별 기호
+Letterlike Symbols: 문자형 기호
+Number Forms: 숫자 형태
+Arrows: 화살표
+Mathematical Operators: 수학 연산자
+Miscellaneous Technical: 기타 기술 기호
+Control Pictures: 제어 문자 그림
+Optical Character Recognition: 광학 문자 인식
+Enclosed Alphanumerics: 괄호 및 원 영숫자
+Box Drawing: 상자 그리기
+Block Elements: 블록 요소
+Geometric Shapes: 기하학 도형
+Miscellaneous Symbols: 기타 기호
+Dingbats: 딩뱃
+Miscellaneous Mathematical Symbols-A: 기타 수학 기호-A
+Supplemental Arrows-A: 보충 화살표-A
+Braille Patterns: 점자 패턴
+Supplemental Arrows-B: 보충 화살표-B
+Miscellaneous Mathematical Symbols-B: 기타 수학 기호-B
+Supplemental Mathematical Operators: 보충 수학 연산자
+Miscellaneous Symbols and Arrows: 기타 기호 및 화살표
+Glagolitic: 글라골 문자
+Latin Extended-C: 라틴 문자 확장-C
+Coptic: 콥트 문자
+Georgian Supplement: 조지아 문자 보충
+Tifinagh: 티피나그 문자
+Ethiopic Extended: 에티오피아 문자 확장
+Cyrillic Extended-A: 키릴 문자 확장-A
+Supplemental Punctuation: 보충 문장 부호
+CJK Radicals Supplement: 한중일 부수 보충
+Kangxi Radicals: 강희 부수
+Ideographic Description Characters: 표의 문자 설명 문자
+CJK Symbols and Punctuation: 한중일 기호 및 문장 부호
+Hiragana: 히라가나
+Katakana: 가타카나
+Bopomofo: 주음부호
+Hangul Compatibility Jamo: 한글 호환 자모
+Kanbun: 한문 기호
+Bopomofo Extended: 주음부호 확장
+CJK Strokes: 한중일 획
+Katakana Phonetic Extensions: 가타카나 음성 기호 확장
+Enclosed CJK Letters and Months: 한중일 괄호 문자 및 월
+CJK Compatibility: 한중일 호환
+CJK Unified Ideographs Extension A: 한중일 통합 한자 확장-A
+Yijing Hexagram Symbols: 역경 육십사괘 기호
+CJK Unified Ideographs: 한중일 통합 한자
+Yi Syllables: 이 문자 음절
+Yi Radicals: 이 문자 부수
+Lisu: 프레이저 문자
+Vai: 바이 문자
+Cyrillic Extended-B: 키릴 문자 확장-B
+Bamum: 바뭄 문자
+Modifier Tone Letters: 성조 수식 문자
+Latin Extended-D: 라틴 문자 확장-D
+Syloti Nagri: 실헤티 나가리
+Common Indic Number Forms: 공통 인도 숫자 형태
+Phags-pa: 파스파 문자
+Saurashtra: 사우라슈트라 문자
+Devanagari Extended: 데바나가리 문자 확장
+Kayah Li: 카야 리 문자
+Rejang: 레장 문자
+Hangul Jamo Extended-A: 한글 자모 확장-A
+Javanese: 자바 문자
+Myanmar Extended-B: 미얀마 문자 확장-B
+Cham: 참 문자
+Myanmar Extended-A: 미얀마 문자 확장-A
+Tai Viet: 타이 비엣 문자
+Meetei Mayek Extensions: 메이테이 마옉 문자 확장
+Ethiopic Extended-A: 에티오피아 문자 확장-A
+Latin Extended-E: 라틴 문자 확장-E
+Cherokee Supplement: 체로키 문자 보충
+Meetei Mayek: 메이테이 마옉 문자
+Hangul Syllables: 한글 음절
+Hangul Jamo Extended-B: 한글 자모 확장-B
+High Surrogates: 상위 서로게이트
+High Private Use Surrogates: 사용자 정의 상위 서로게이트
+Low Surrogates: 하위 서로게이트
+Private Use Area: 사용자 정의 영역
+CJK Compatibility Ideographs: 한중일 호환 한자
+Alphabetic Presentation Forms: 알파벳 표현형
+Arabic Presentation Forms-A: 아랍 문자 표현형-A
+Variation Selectors: 이형 선택자
+Vertical Forms: 세로쓰기 형태
+Combining Half Marks: 조합용 반쪽 기호
+CJK Compatibility Forms: 한중일 호환형
+Small Form Variants: 소형 변형
+Arabic Presentation Forms-B: 아랍 문자 표현형-B
+Halfwidth and Fullwidth Forms: 반각 및 전각 형태
+Specials: 특수 문자
+Linear B Syllabary: 선형 문자 B 음절 문자
+Linear B Ideograms: 선형 문자 B 표의 문자
+Aegean Numbers: 에게 숫자
+Ancient Greek Numbers: 고대 그리스 숫자
+Ancient Symbols: 고대 기호
+Phaistos Disc: 파이스토스 원반
+Lycian: 리키아 문자
+Carian: 카리아 문자
+Coptic Epact Numbers: 콥트 삽입일 숫자
+Old Italic: 고대 이탈리아 문자
+Gothic: 고트 문자
+Old Permic: 고대 페름 문자
+Ugaritic: 우가리트 문자
+Old Persian: 고대 페르시아 문자
+Deseret: 디저렛 문자
+Shavian: 샤비안 문자
+Osmanya: 오스마니아 문자
+Osage: 오세이지 문자
+Elbasan: 엘바산 문자
+Caucasian Albanian: 캅카스 알바니아 문자
+Vithkuqi: 비트쿠치 문자
+Todhri: 토드리 문자
+Linear A: 선형 문자(A)
+Latin Extended-F: 라틴 문자 확장-F
+Cypriot Syllabary: 키프로스 음절 문자
+Imperial Aramaic: 제국 아람 문자
+Palmyrene: 팔미라 문자
+Nabataean: 나바테아 문자
+Hatran: 하트라 문자
+Phoenician: 페니키아 문자
+Lydian: 리디아 문자
+Sidetic: 시데 문자
+Meroitic Hieroglyphs: 메로에 상형 문자
+Meroitic Cursive: 메로에 필기체
+Kharoshthi: 카로슈티 문자
+Old South Arabian: 고대 남아라비아 문자
+Old North Arabian: 고대 북아라비아 문자
+Manichaean: 마니교 문자
+Avestan: 아베스타 문자
+Inscriptional Parthian: 명문 파르티아 문자
+Inscriptional Pahlavi: 명문 팔라비 문자
+Psalter Pahlavi: 시편 팔라비 문자
+Old Turkic: 고대 튀르크 문자
+Old Hungarian: 고대 헝가리 문자
+Hanifi Rohingya: 하니피 로힝야 문자
+Garay: 가라이 문자
+Rumi Numeral Symbols: 루미 숫자 기호
+Yezidi: 예지디 문자
+Arabic Extended-C: 아랍 문자 확장-C
+Old Sogdian: 고대 소그드 문자
+Sogdian: 소그드 문자
+Old Uyghur: 고대 위구르 문자
+Chorasmian: 호라즘 문자
+Elymaic: 엘리마이스 문자
+Brahmi: 브라미
+Kaithi: 카이티 문자
+Sora Sompeng: 소라 솜펭 문자
+Chakma: 차크마 문자
+Mahajani: 마하자니 문자
+Sharada: 사라다 문자
+Sinhala Archaic Numbers: 싱할라 고대 숫자
+Khojki: 코즈키 문자
+Multani: 물타니 문자
+Khudawadi: 쿠다와디 문자
+Grantha: 그란타 문자
+Tulu-Tigalari: 툴루 티갈라리 문자
+Newa: 네와 문자
+Tirhuta: 티르후타 문자
+Siddham: 실담자
+Modi: 모디 문자
+Mongolian Supplement: 몽골 문자 보충
+Takri: 타크리 문자
+Myanmar Extended-C: 미얀마 문자 확장-C
+Ahom: 아홈 문자
+Dogra: 도그라 문자
+Warang Citi: 바랑 크시티 문자
+Dives Akuru: 디베스 아쿠루 문자
+Nandinagari: 난디나가리 문자
+Zanabazar Square: 자나바자르 방형 문자
+Soyombo: 소욤보 문자
+Unified Canadian Aboriginal Syllabics Extended-A: 통합 캐나다 원주민 음절 문자 확장-A
+Pau Cin Hau: 파우 친 하우 문자
+Devanagari Extended-A: 데바나가리 문자 확장-A
+Sharada Supplement: 사라다 문자 보충
+Sunuwar: 수누와르 문자
+Bhaiksuki: 바이크슈키 문자
+Marchen: 마르첸 문자
+Masaram Gondi: 마사람 곤디 문자
+Gunjala Gondi: 군잘라 곤디 문자
+Tolong Siki: 톨롱 시키 문자
+Bengali Supplement: 벵골 문자 보충
+Makasar: 마카사르 문자
+Kawi: 카위 문자
+Lisu Supplement: 프레이저 문자 보충
+Tamil Supplement: 타밀 문자 보충
+Cuneiform: 쐐기 문자
+Cuneiform Numbers and Punctuation: 쐐기 문자 숫자 및 문장 부호
+Early Dynastic Cuneiform: 초기 왕조 쐐기 문자
+Archaic Cuneiform Numerals: 고대 쐐기 문자 숫자
+Cypro-Minoan: 키프로스 미노아 문자
+Egyptian Hieroglyphs: 이집트 상형 문자
+Egyptian Hieroglyph Format Controls: 이집트 상형 문자 서식 제어
+Egyptian Hieroglyphs Extended-A: 이집트 상형 문자 확장-A
+Anatolian Hieroglyphs: 아나톨리아 상형 문자
+Gurung Khema: 구룽 케마 문자
+Bamum Supplement: 바뭄 문자 보충
+Mro: 므로 문자
+Tangsa: 탕사 문자
+Bassa Vah: 바사바흐 문자
+Pahawh Hmong: 파하우 몽 문자
+Kirat Rai: 키라트 라이 문자
+Medefaidrin: 메데파이드린 문자
+Beria Erfe: 베리아 에르페 문자
+Miao: 먀오 문자
+Ideographic Symbols and Punctuation: 표의 문자 기호 및 문장 부호
+Tangut: 서하 문자
+Tangut Components: 서하 문자 구성 요소
+Khitan Small Script: 거란 소자
+Tangut Supplement: 서하 문자 보충
+Tangut Components Supplement: 서하 문자 구성 요소 보충
+Jurchen: 여진 문자
+Jurchen Radicals: 여진 문자 부수
+Kana Extended-B: 가나 확장-B
+Kana Supplement: 가나 보충
+Kana Extended-A: 가나 확장-A
+Small Kana Extension: 작은 가나 확장
+Nushu: 누슈 문자
+Duployan: 뒤플루아예 속기
+Shorthand Format Controls: 속기 서식 제어
+Symbols for Legacy Computing Supplement: 레거시 컴퓨팅 기호 보충
+Miscellaneous Symbols Supplement: 기타 기호 보충
+Znamenny Musical Notation: 즈나메니 음악 기보법
+Byzantine Musical Symbols: 비잔틴 음악 기호
+Musical Symbols: 음악 기호
+Ancient Greek Musical Notation: 고대 그리스 음악 기보법
+Musical Symbols Supplement: 음악 기호 보충
+Kaktovik Numerals: 칵토비크 숫자
+Mayan Numerals: 마야 숫자
+Tai Xuan Jing Symbols: 태현경 기호
+Counting Rod Numerals: 산가지 숫자
+Mathematical Alphanumeric Symbols: 수학 영숫자 기호
+Sutton SignWriting: 서튼 수화 문자
+Miscellaneous Symbols and Arrows Extended: 기타 기호 및 화살표 확장
+Latin Extended-G: 라틴 문자 확장-G
+Glagolitic Supplement: 글라골 문자 보충
+Cyrillic Extended-D: 키릴 문자 확장-D
+Nyiakeng Puachue Hmong: 니아켕 푸아추에 몽 문자
+Toto: 토토 문자
+Wancho: 완초 문자
+Nag Mundari: 나그 문다리 문자
+Ol Onal: 올 오날 문자
+Tai Yo: 타이 요 문자
+Ethiopic Extended-B: 에티오피아 문자 확장-B
+Mende Kikakui: 멘데 키카쿠이 문자
+Adlam: 아들람 문자
+Indic Siyaq Numbers: 인도 시야크 숫자
+Ottoman Siyaq Numbers: 오스만 시야크 숫자
+Arabic Mathematical Alphabetic Symbols: 아랍 수학 알파벳 기호
+Mahjong Tiles: 마작패
+Domino Tiles: 도미노 타일
+Playing Cards: 플레잉 카드
+Enclosed Alphanumeric Supplement: 괄호 및 원 영숫자 보충
+Enclosed Ideographic Supplement: 괄호 및 원 표의 문자 보충
+Miscellaneous Symbols and Pictographs: 기타 기호 및 그림 문자
+Emoticons: 이모티콘
+Ornamental Dingbats: 장식용 딩뱃
+Transport and Map Symbols: 교통 및 지도 기호
+Alchemical Symbols: 연금술 기호
+Geometric Shapes Extended: 기하학 도형 확장
+Supplemental Arrows-C: 보충 화살표-C
+Supplemental Symbols and Pictographs: 보충 기호 및 그림 문자
+Chess Symbols: 체스 기호
+Symbols and Pictographs Extended-A: 기호 및 그림 문자 확장-A
+Symbols for Legacy Computing: 레거시 컴퓨팅 기호
+CJK Unified Ideographs Extension B: 한중일 통합 한자 확장-B
+CJK Unified Ideographs Extension C: 한중일 통합 한자 확장-C
+CJK Unified Ideographs Extension D: 한중일 통합 한자 확장-D
+CJK Unified Ideographs Extension E: 한중일 통합 한자 확장-E
+CJK Unified Ideographs Extension F: 한중일 통합 한자 확장-F
+CJK Unified Ideographs Extension I: 한중일 통합 한자 확장-I
+CJK Compatibility Ideographs Supplement: 한중일 호환 한자 보충
+CJK Unified Ideographs Extension G: 한중일 통합 한자 확장-G
+CJK Unified Ideographs Extension H: 한중일 통합 한자 확장-H
+CJK Unified Ideographs Extension J: 한중일 통합 한자 확장-J
+Seal: 소전
+Tags: 태그
+Variation Selectors Supplement: 이형 선택자 보충
+Supplementary Private Use Area-A: 보충 사용자 정의 영역-A
+Supplementary Private Use Area-B: 보충 사용자 정의 영역-B

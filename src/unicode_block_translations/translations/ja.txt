@@ -1,0 +1,356 @@
+# Unicode: 18.0.0
+# ja
+
+Basic Latin: 基本ラテン文字
+Latin-1 Supplement: ラテン1補助
+Latin Extended-A: ラテン文字拡張A
+Latin Extended-B: ラテン文字拡張B
+IPA Extensions: IPA拡張
+Spacing Modifier Letters: 前進を伴う修飾文字
+Combining Diacritical Marks: ダイアクリティカルマーク（合成可能）
+Greek and Coptic: ギリシア文字及びコプト文字
+Cyrillic: キリル文字
+Cyrillic Supplement: キリル文字補助
+Armenian: アルメニア文字
+Hebrew: ヘブライ文字
+Arabic: アラビア文字
+Syriac: シリア文字
+Arabic Supplement: アラビア文字補助
+Thaana: ターナ文字
+NKo: ンコ文字
+Samaritan: サマリア文字
+Mandaic: マンダ文字
+Syriac Supplement: シリア文字補助
+Arabic Extended-B: アラビア文字拡張B
+Arabic Extended-A: アラビア文字拡張A
+Devanagari: デーバナーガリー文字
+Bengali: ベンガル文字
+Gurmukhi: グルムキー文字
+Gujarati: グジャラート文字
+Oriya: オディア文字
+Tamil: タミル文字
+Telugu: テルグ文字
+Kannada: カンナダ文字
+Malayalam: マラヤーラム文字
+Sinhala: シンハラ文字
+Thai: タイ文字
+Lao: ラオ文字
+Tibetan: チベット文字
+Myanmar: ミャンマー文字
+Georgian: ジョージア文字
+Hangul Jamo: ハングル字母
+Ethiopic: エチオピア文字
+Ethiopic Supplement: エチオピア文字補助
+Cherokee: チェロキー文字
+Unified Canadian Aboriginal Syllabics: 統合カナダ先住民音節文字
+Ogham: オガム文字
+Runic: ルーン文字
+Tagalog: タガログ文字
+Hanunoo: ハヌノオ文字
+Buhid: ブヒッド文字
+Tagbanwa: タグバンワ文字
+Khmer: クメール文字
+Mongolian: モンゴル文字
+Unified Canadian Aboriginal Syllabics Extended: 統合カナダ先住民音節文字拡張
+Limbu: リンブ文字
+Tai Le: タイ・レ文字
+New Tai Lue: 新タイ・ルー文字
+Khmer Symbols: クメール記号
+Buginese: ブギス文字
+Tai Tham: ラーンナー文字
+Combining Diacritical Marks Extended: ダイアクリティカルマーク（合成可能）拡張
+Balinese: バリ文字
+Sundanese: スンダ文字
+Batak: バタク文字
+Lepcha: レプチャ文字
+Ol Chiki: オルチキ文字
+Cyrillic Extended-C: キリル文字拡張C
+Georgian Extended: ジョージア文字拡張
+Sundanese Supplement: スンダ文字補助
+Vedic Extensions: ヴェーダ文字拡張
+Phonetic Extensions: 音声記号拡張
+Phonetic Extensions Supplement: 音声記号拡張補助
+Combining Diacritical Marks Supplement: ダイアクリティカルマーク（合成可能）補助
+Latin Extended Additional: ラテン文字拡張追加
+Greek Extended: ギリシア文字拡張
+General Punctuation: 一般句読点
+Superscripts and Subscripts: 上付き・下付き
+Currency Symbols: 通貨記号
+Combining Diacritical Marks for Symbols: 記号用ダイアクリティカルマーク（合成可能）
+Letterlike Symbols: 文字様記号
+Number Forms: 数字に準じるもの
+Arrows: 矢印
+Mathematical Operators: 数学記号
+Miscellaneous Technical: その他の技術用記号
+Control Pictures: 制御機能用記号
+Optical Character Recognition: 光学式文字認識
+Enclosed Alphanumerics: 囲み英数字
+Box Drawing: 罫線素片
+Block Elements: ブロック要素
+Geometric Shapes: 幾何学模様
+Miscellaneous Symbols: その他の記号
+Dingbats: 装飾記号
+Miscellaneous Mathematical Symbols-A: その他の数学記号A
+Supplemental Arrows-A: 補助矢印A
+Braille Patterns: 点字図形
+Supplemental Arrows-B: 補助矢印B
+Miscellaneous Mathematical Symbols-B: その他の数学記号B
+Supplemental Mathematical Operators: 補助数学記号
+Miscellaneous Symbols and Arrows: その他の記号及び矢印
+Glagolitic: グラゴル文字
+Latin Extended-C: ラテン文字拡張C
+Coptic: コプト文字
+Georgian Supplement: ジョージア文字補助
+Tifinagh: ティフナグ文字
+Ethiopic Extended: エチオピア文字拡張
+Cyrillic Extended-A: キリル文字拡張A
+Supplemental Punctuation: 補助句読点
+CJK Radicals Supplement: CJK部首補助
+Kangxi Radicals: 康熙部首
+Ideographic Description Characters: 漢字構成記述文字
+CJK Symbols and Punctuation: CJKの記号及び句読点
+Hiragana: ひらがな
+Katakana: カタカナ
+Bopomofo: 注音字母
+Hangul Compatibility Jamo: ハングル互換字母
+Kanbun: 漢文用記号
+Bopomofo Extended: 注音字母拡張
+CJK Strokes: CJKの筆画
+Katakana Phonetic Extensions: 片仮名拡張
+Enclosed CJK Letters and Months: 囲みCJK文字・月
+CJK Compatibility: CJK互換用文字
+CJK Unified Ideographs Extension A: CJK統合漢字拡張A
+Yijing Hexagram Symbols: 易経記号
+CJK Unified Ideographs: CJK統合漢字
+Yi Syllables: イ文字音節
+Yi Radicals: イ文字部首
+Lisu: フレイザー文字
+Vai: ヴァイ文字
+Cyrillic Extended-B: キリル文字拡張B
+Bamum: バムン文字
+Modifier Tone Letters: 声調修飾文字
+Latin Extended-D: ラテン文字拡張D
+Syloti Nagri: シロティ・ナグリ文字
+Common Indic Number Forms: 共通インド数字に準じるもの
+Phags-pa: パスパ文字
+Saurashtra: サウラーシュトラ文字
+Devanagari Extended: デーバナーガリー文字拡張
+Kayah Li: カヤー文字
+Rejang: ルジャン文字
+Hangul Jamo Extended-A: ハングル字母拡張A
+Javanese: ジャワ文字
+Myanmar Extended-B: ミャンマー文字拡張B
+Cham: チャム文字
+Myanmar Extended-A: ミャンマー文字拡張A
+Tai Viet: タイ・ヴェト文字
+Meetei Mayek Extensions: メイテイ文字拡張
+Ethiopic Extended-A: エチオピア文字拡張A
+Latin Extended-E: ラテン文字拡張E
+Cherokee Supplement: チェロキー文字補助
+Meetei Mayek: メイテイ文字
+Hangul Syllables: ハングル音節文字
+Hangul Jamo Extended-B: ハングル字母拡張B
+High Surrogates: 上位サロゲート
+High Private Use Surrogates: 私用上位サロゲート
+Low Surrogates: 下位サロゲート
+Private Use Area: 私用領域
+CJK Compatibility Ideographs: CJK互換漢字
+Alphabetic Presentation Forms: アルファベット表示形
+Arabic Presentation Forms-A: アラビア表示形A
+Variation Selectors: 異体字セレクタ
+Vertical Forms: 縦書き形
+Combining Half Marks: 半記号（合成可能）
+CJK Compatibility Forms: CJK互換形
+Small Form Variants: 小字形
+Arabic Presentation Forms-B: アラビア表示形B
+Halfwidth and Fullwidth Forms: 半角・全角形
+Specials: 特殊用途文字
+Linear B Syllabary: 線文字B音節文字
+Linear B Ideograms: 線文字B表意文字
+Aegean Numbers: エーゲ数字
+Ancient Greek Numbers: 古代ギリシア数字
+Ancient Symbols: 古代記号
+Phaistos Disc: ファイストスの円盤
+Lycian: リキア文字
+Carian: カリア文字
+Coptic Epact Numbers: コプト・エパクト数字
+Old Italic: 古イタリア文字
+Gothic: ゴート文字
+Old Permic: 古ぺルム文字
+Ugaritic: ウガリット文字
+Old Persian: 古代ペルシア文字
+Deseret: デセレット文字
+Shavian: ショー文字
+Osmanya: オスマニア文字
+Osage: オセージ文字
+Elbasan: エルバサン文字
+Caucasian Albanian: カフカス・アルバニア文字
+Vithkuqi: ヴィトクキ文字
+Todhri: トドリ文字
+Linear A: 線文字A
+Latin Extended-F: ラテン文字拡張F
+Cypriot Syllabary: キプロス音節文字
+Imperial Aramaic: 帝国アラム文字
+Palmyrene: パルミラ文字
+Nabataean: ナバテア文字
+Hatran: ハトラ文字
+Phoenician: フェニキア文字
+Lydian: リディア文字
+Sidetic: シデ文字
+Meroitic Hieroglyphs: メロエ象形文字
+Meroitic Cursive: メロエ文字草書体
+Kharoshthi: カローシュティー文字
+Old South Arabian: 古代南アラビア文字
+Old North Arabian: 古代北アラビア文字
+Manichaean: マニ文字
+Avestan: アヴェスター文字
+Inscriptional Parthian: 碑文パルティア文字
+Inscriptional Pahlavi: 碑文パフラヴィー文字
+Psalter Pahlavi: 詩編用パフラヴィー文字
+Old Turkic: 古代トルコ文字
+Old Hungarian: 古代ハンガリー文字
+Hanifi Rohingya: ハニフィ・ロヒンギャ文字
+Garay: ガライ文字
+Rumi Numeral Symbols: ルーミー数字記号
+Yezidi: ヤジディ文字
+Arabic Extended-C: アラビア文字拡張C
+Old Sogdian: 古ソグド文字
+Sogdian: ソグド文字
+Old Uyghur: 古ウイグル文字
+Chorasmian: ホラズム文字
+Elymaic: エリマイス文字
+Brahmi: ブラーフミー文字
+Kaithi: カイティ文字
+Sora Sompeng: ソラング・ソンペング文字
+Chakma: チャクマ文字
+Mahajani: マハージャニー文字
+Sharada: シャーラダー文字
+Sinhala Archaic Numbers: シンハラ古数字
+Khojki: ホジャ文字
+Multani: ムルターニー文字
+Khudawadi: クダワディ文字
+Grantha: グランタ文字
+Tulu-Tigalari: トゥル・ティガラリ文字
+Newa: ネワール文字
+Tirhuta: ティルフータ文字
+Siddham: 梵字
+Modi: モーディー文字
+Mongolian Supplement: モンゴル文字補助
+Takri: タークリー文字
+Myanmar Extended-C: ミャンマー文字拡張C
+Ahom: アーホム文字
+Dogra: ドーグラー文字
+Warang Citi: バラン・クシティ文字
+Dives Akuru: ディヴェス・アクル文字
+Nandinagari: ナンディナーガリー文字
+Zanabazar Square: ザナバザル方形文字
+Soyombo: ソヨンボ文字
+Unified Canadian Aboriginal Syllabics Extended-A: 統合カナダ先住民音節文字拡張A
+Pau Cin Hau: パウ・チン・ハウ文字
+Devanagari Extended-A: デーバナーガリー文字拡張A
+Sharada Supplement: シャーラダー文字補助
+Sunuwar: スヌワール文字
+Bhaiksuki: バイクシュキー文字
+Marchen: マルチェン文字
+Masaram Gondi: マサラム・ゴーンディー文字
+Gunjala Gondi: グンジャラ・ゴーンディー文字
+Tolong Siki: トロン・シキ文字
+Bengali Supplement: ベンガル文字補助
+Makasar: マカッサル文字
+Kawi: カウィ文字
+Lisu Supplement: フレイザー文字補助
+Tamil Supplement: タミル文字補助
+Cuneiform: 楔形文字
+Cuneiform Numbers and Punctuation: 楔形文字の数字及び句読点
+Early Dynastic Cuneiform: 初期王朝期楔形文字
+Archaic Cuneiform Numerals: 古拙楔形文字数字
+Cypro-Minoan: キプロ・ミノア文字
+Egyptian Hieroglyphs: エジプト聖刻文字
+Egyptian Hieroglyph Format Controls: エジプト聖刻文字書式制御
+Egyptian Hieroglyphs Extended-A: エジプト聖刻文字拡張A
+Anatolian Hieroglyphs: アナトリア象形文字
+Gurung Khema: グルン・ケマ文字
+Bamum Supplement: バムン文字補助
+Mro: ムロ文字
+Tangsa: タンサ文字
+Bassa Vah: バサ文字
+Pahawh Hmong: パハウ・フモン文字
+Kirat Rai: キラット・ライ文字
+Medefaidrin: メデファイドリン文字
+Beria Erfe: ベリア・エルフェ文字
+Miao: ミャオ文字
+Ideographic Symbols and Punctuation: 漢字の記号及び句読点
+Tangut: 西夏文字
+Tangut Components: 西夏文字部品
+Khitan Small Script: 契丹小字
+Tangut Supplement: 西夏文字補助
+Tangut Components Supplement: 西夏文字部品補助
+Jurchen: 女真文字
+Jurchen Radicals: 女真文字部首
+Kana Extended-B: 仮名拡張B
+Kana Supplement: 仮名補助
+Kana Extended-A: 仮名拡張A
+Small Kana Extension: 小書き仮名拡張
+Nushu: 女書
+Duployan: デュプロワエ式速記
+Shorthand Format Controls: 速記書式制御
+Symbols for Legacy Computing Supplement: 旧式コンピュータ用記号補助
+Miscellaneous Symbols Supplement: その他の記号補助
+Znamenny Musical Notation: ズナメニー音楽記譜法
+Byzantine Musical Symbols: ビザンチン音楽記号
+Musical Symbols: 音楽記号
+Ancient Greek Musical Notation: 古代ギリシア音楽記号
+Musical Symbols Supplement: 音楽記号補助
+Kaktovik Numerals: カクトビク数字
+Mayan Numerals: マヤ数字
+Tai Xuan Jing Symbols: 太玄経記号
+Counting Rod Numerals: 算木
+Mathematical Alphanumeric Symbols: 数学用英数字記号
+Sutton SignWriting: サットン手話文字
+Miscellaneous Symbols and Arrows Extended: その他の記号及び矢印拡張
+Latin Extended-G: ラテン文字拡張G
+Glagolitic Supplement: グラゴル文字補助
+Cyrillic Extended-D: キリル文字拡張D
+Nyiakeng Puachue Hmong: ニアケン・プアチュエ・フモン文字
+Toto: トト文字
+Wancho: ワンチョ文字
+Nag Mundari: ナグ・ムンダリ文字
+Ol Onal: オル・オナル文字
+Tai Yo: タイ・ヨー文字
+Ethiopic Extended-B: エチオピア文字拡張B
+Mende Kikakui: メンデ・キカクイ文字
+Adlam: アドラム文字
+Indic Siyaq Numbers: インド・シヤーク数字
+Ottoman Siyaq Numbers: オスマン・シヤーク数字
+Arabic Mathematical Alphabetic Symbols: アラビア数学用文字記号
+Mahjong Tiles: 麻雀牌
+Domino Tiles: ドミノ牌
+Playing Cards: トランプ
+Enclosed Alphanumeric Supplement: 囲み英数字補助
+Enclosed Ideographic Supplement: 囲み表意文字補助
+Miscellaneous Symbols and Pictographs: その他の記号及び絵文字
+Emoticons: 顔文字
+Ornamental Dingbats: 装飾用絵記号
+Transport and Map Symbols: 交通及び地図の記号
+Alchemical Symbols: 錬金術記号
+Geometric Shapes Extended: 幾何学模様拡張
+Supplemental Arrows-C: 補助矢印C
+Supplemental Symbols and Pictographs: 補助記号及び絵文字
+Chess Symbols: チェス記号
+Symbols and Pictographs Extended-A: 記号及び絵文字拡張A
+Symbols for Legacy Computing: 旧式コンピュータ用記号
+CJK Unified Ideographs Extension B: CJK統合漢字拡張B
+CJK Unified Ideographs Extension C: CJK統合漢字拡張C
+CJK Unified Ideographs Extension D: CJK統合漢字拡張D
+CJK Unified Ideographs Extension E: CJK統合漢字拡張E
+CJK Unified Ideographs Extension F: CJK統合漢字拡張F
+CJK Unified Ideographs Extension I: CJK統合漢字拡張I
+CJK Compatibility Ideographs Supplement: CJK互換漢字補助
+CJK Unified Ideographs Extension G: CJK統合漢字拡張G
+CJK Unified Ideographs Extension H: CJK統合漢字拡張H
+CJK Unified Ideographs Extension J: CJK統合漢字拡張J
+Seal: 小篆
+Tags: タグ
+Variation Selectors Supplement: 異体字セレクタ補助
+Supplementary Private Use Area-A: 補助私用領域A
+Supplementary Private Use Area-B: 補助私用領域B

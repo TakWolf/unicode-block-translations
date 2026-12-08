@@ -1,0 +1,356 @@
+# Unicode: 18.0.0
+# fr
+
+Basic Latin: Latin de base
+Latin-1 Supplement: Supplément Latin-1
+Latin Extended-A: Latin étendu A
+Latin Extended-B: Latin étendu B
+IPA Extensions: Supplément pour l’API
+Spacing Modifier Letters: Lettres modificatives à chasse
+Combining Diacritical Marks: Diacritiques
+Greek and Coptic: Grec et copte
+Cyrillic: Cyrillique
+Cyrillic Supplement: Supplément cyrillique
+Armenian: Arménien
+Hebrew: Hébreu
+Arabic: Arabe
+Syriac: Syriaque
+Arabic Supplement: Supplément arabe
+Thaana: Thâna
+NKo: N’ko
+Samaritan: Samaritain
+Mandaic: Mandéen
+Syriac Supplement: Supplément syriaque
+Arabic Extended-B: Arabe étendu B
+Arabic Extended-A: Arabe étendu A
+Devanagari: Dévanâgarî
+Bengali: Bengali et assamais
+Gurmukhi: Gourmoukhî
+Gujarati: Goudjarati
+Oriya: Oriya (Odia)
+Tamil: Tamoul
+Telugu: Télougou
+Kannada: Kannara
+Malayalam: Malayalam
+Sinhala: Singhalais
+Thai: Thaï
+Lao: Lao
+Tibetan: Tibétain
+Myanmar: Birman
+Georgian: Géorgien
+Hangul Jamo: Jamos hangûl
+Ethiopic: Éthiopien
+Ethiopic Supplement: Supplément éthiopien
+Cherokee: Chérokie
+Unified Canadian Aboriginal Syllabics: Syllabaires autochtones canadiens
+Ogham: Ogam
+Runic: Runes
+Tagalog: Tagalog
+Hanunoo: Hanounóo
+Buhid: Bouhid
+Tagbanwa: Tagbanoua
+Khmer: Khmer
+Mongolian: Mongol
+Unified Canadian Aboriginal Syllabics Extended: Syllabaires autochtones canadiens étendus
+Limbu: Limbu
+Tai Le: Taï-le
+New Tai Lue: Nouveau taï lü
+Khmer Symbols: Symboles khmers
+Buginese: Bougui
+Tai Tham: Taï-tham
+Combining Diacritical Marks Extended: Diacritiques complémentaires
+Balinese: Balinais
+Sundanese: Soundanais
+Batak: Batak
+Lepcha: Leptcha
+Ol Chiki: Ol tchiki
+Cyrillic Extended-C: Cyrillique étendu C
+Georgian Extended: Géorgien étendu
+Sundanese Supplement: Supplément soundanais
+Vedic Extensions: Védique (supplément védique)
+Phonetic Extensions: Supplément phonétique
+Phonetic Extensions Supplement: Supplément phonétique étendu
+Combining Diacritical Marks Supplement: Supplément de diacritiques
+Latin Extended Additional: Latin étendu additionnel
+Greek Extended: Grec étendu
+General Punctuation: Ponctuation générale
+Superscripts and Subscripts: Exposants et indices
+Currency Symbols: Symboles monétaires
+Combining Diacritical Marks for Symbols: Signes combinatoires pour des symboles
+Letterlike Symbols: Symboles de type lettre
+Number Forms: Formes numérales
+Arrows: Flèches
+Mathematical Operators: Opérateurs mathématiques
+Miscellaneous Technical: Signes techniques divers
+Control Pictures: Pictogrammes de commande
+Optical Character Recognition: Reconnaissance optique de caractères (ROC)
+Enclosed Alphanumerics: Symboles alphanumériques bornés ou entourés
+Box Drawing: Filets
+Block Elements: Pavés
+Geometric Shapes: Formes géométriques
+Miscellaneous Symbols: Symboles divers
+Dingbats: Casseau (dingbats)
+Miscellaneous Mathematical Symbols-A: Divers symboles mathématiques - A
+Supplemental Arrows-A: Supplément A de flèches
+Braille Patterns: Combinaisons braille
+Supplemental Arrows-B: Supplément B de flèches
+Miscellaneous Mathematical Symbols-B: Divers symboles mathématiques - B
+Supplemental Mathematical Operators: Opérateurs mathématiques supplémentaires
+Miscellaneous Symbols and Arrows: Divers symboles et flèches
+Glagolitic: Glagolitique
+Latin Extended-C: Latin étendu C
+Coptic: Copte
+Georgian Supplement: Supplément géorgien
+Tifinagh: Tifinaghe
+Ethiopic Extended: Éthiopien étendu
+Cyrillic Extended-A: Cyrillique étendu A
+Supplemental Punctuation: Ponctuation complémentaire
+CJK Radicals Supplement: Formes supplémentaires des clés CJC
+Kangxi Radicals: Clés du Kangxi
+Ideographic Description Characters: Caractères de description idéographique
+CJK Symbols and Punctuation: Symboles et ponctuation CJC
+Hiragana: Hiragana
+Katakana: Katakana
+Bopomofo: Bopomofo
+Hangul Compatibility Jamo: Jamos hangûl de compatibilité
+Kanbun: Kanboun
+Bopomofo Extended: Bopomofo étendu
+CJK Strokes: Traits CJC
+Katakana Phonetic Extensions: Supplément phonétique katakana
+Enclosed CJK Letters and Months: Lettres et mois CJC délimités
+CJK Compatibility: Compatibilité CJC
+CJK Unified Ideographs Extension A: Supplément A aux idéogrammes unifiés CJC
+Yijing Hexagram Symbols: Hexagrammes du Yi-king
+CJK Unified Ideographs: Idéogrammes unifiés CJC
+Yi Syllables: Syllabaire yi des Monts frais
+Yi Radicals: Clés yi
+Lisu: Lissou
+Vai: Vaï
+Cyrillic Extended-B: Cyrillique étendu B
+Bamum: Bamoum
+Modifier Tone Letters: Lettres modificatives de ton
+Latin Extended-D: Latin étendu D
+Syloti Nagri: Sylotî nâgrî
+Common Indic Number Forms: Formes numériques communes indiennes
+Phags-pa: Phags-pa
+Saurashtra: Saurachtra
+Devanagari Extended: Dévanâgarî étendue
+Kayah Li: Kayah li
+Rejang: Rejang
+Hangul Jamo Extended-A: Jamos hangûl complémentaires A
+Javanese: Javanais
+Myanmar Extended-B: Birman étendu B
+Cham: Tcham
+Myanmar Extended-A: Birman étendu A
+Tai Viet: Taï-viet
+Meetei Mayek Extensions: Supplément meitei mayek
+Ethiopic Extended-A: Éthiopien étendu A
+Latin Extended-E: Latin étendu E
+Cherokee Supplement: Supplément chérokie
+Meetei Mayek: Meitei mayek
+Hangul Syllables: Syllabes hangûl
+Hangul Jamo Extended-B: Jamos hangûl complémentaires B
+High Surrogates: Demi-zone haute
+High Private Use Surrogates: Partie à usage privé de la demi-zone haute
+Low Surrogates: Demi-zone basse
+Private Use Area: Zone à usage privé
+CJK Compatibility Ideographs: Idéogrammes de compatibilité CJC
+Alphabetic Presentation Forms: Formes de présentation alphabétiques
+Arabic Presentation Forms-A: Formes A de présentation arabes
+Variation Selectors: Sélecteurs de variante
+Vertical Forms: Formes verticales
+Combining Half Marks: Demi-signes combinatoires
+CJK Compatibility Forms: Formes de compatibilité CJC
+Small Form Variants: Petites variantes de forme
+Arabic Presentation Forms-B: Formes B de présentation arabes
+Halfwidth and Fullwidth Forms: Formes de demi-chasse et de pleine chasse
+Specials: Caractères spéciaux
+Linear B Syllabary: Syllabaire linéaire B
+Linear B Ideograms: Idéogrammes du linéaire B
+Aegean Numbers: Nombres égéens
+Ancient Greek Numbers: Nombres grecs anciens
+Ancient Symbols: Symboles de l’Antiquité
+Phaistos Disc: Disque de Phaïstos
+Lycian: Lycien
+Carian: Carien
+Coptic Epact Numbers: Nombres épactes coptes
+Old Italic: Vieil italique
+Gothic: Gotique
+Old Permic: Ancien permien
+Ugaritic: Ougaritique
+Old Persian: Vieux perse
+Deseret: Déséret
+Shavian: Shavien
+Osmanya: Osmanya
+Osage: Osage
+Elbasan: Elbasan
+Caucasian Albanian: Albanien caucasien
+Vithkuqi: Vithkuqi
+Todhri: Todhri
+Linear A: Linéaire A
+Latin Extended-F: Latin étendu F
+Cypriot Syllabary: Syllabaire chypriote
+Imperial Aramaic: Araméen impérial
+Palmyrene: Palmyréen
+Nabataean: Nabatéen
+Hatran: Hatréen
+Phoenician: Phénicien
+Lydian: Lydien
+Sidetic: Sidétique
+Meroitic Hieroglyphs: Hiéroglyphes méroïtiques
+Meroitic Cursive: Cursif méroïtique
+Kharoshthi: Kharochthî
+Old South Arabian: Sud-arabique ancien
+Old North Arabian: Vieil arabe du Nord
+Manichaean: Manichéen
+Avestan: Avestique
+Inscriptional Parthian: Parthe des inscriptions
+Inscriptional Pahlavi: Pehlvi des inscriptions
+Psalter Pahlavi: Pehlvi des psautiers
+Old Turkic: Vieux-turc
+Old Hungarian: Runes hongroises
+Hanifi Rohingya: Rohingya hanifi
+Garay: Garay
+Rumi Numeral Symbols: Symboles numéraux rûmî
+Yezidi: Yézidi
+Arabic Extended-C: Arabe étendu C
+Old Sogdian: Vieux-sogdien
+Sogdian: Sogdien
+Old Uyghur: Vieil-ouïgour
+Chorasmian: Chorasmien
+Elymaic: Élyméen
+Brahmi: Brahmi
+Kaithi: Kayathi
+Sora Sompeng: Sora sompeng
+Chakma: Chakma
+Mahajani: Mahajani
+Sharada: Charada
+Sinhala Archaic Numbers: Nombres archaïques singhalais
+Khojki: Khojki
+Multani: Multanais
+Khudawadi: Khudawadi
+Grantha: Grantha
+Tulu-Tigalari: Toulou-tigalari
+Newa: Néwar
+Tirhuta: Tirhuta
+Siddham: Siddham
+Modi: Modi
+Mongolian Supplement: Supplément mongol
+Takri: Takri
+Myanmar Extended-C: Birman étendu C
+Ahom: Âhom
+Dogra: Dogra
+Warang Citi: Varang kchiti
+Dives Akuru: Dives akuru
+Nandinagari: Nandinâgarî
+Zanabazar Square: Zanabazar carré
+Soyombo: Soyombo
+Unified Canadian Aboriginal Syllabics Extended-A: Syllabaires autochtones canadiens étendus A
+Pau Cin Hau: Pau cin hau
+Devanagari Extended-A: Dévanâgarî étendue A
+Sharada Supplement: Supplément charada
+Sunuwar: Sounwar
+Bhaiksuki: Bhaiksuki
+Marchen: Marchen
+Masaram Gondi: Gondi de Masaram
+Gunjala Gondi: Gondi de Gunjala
+Tolong Siki: Tolong siki
+Bengali Supplement: Supplément bengali
+Makasar: Macassar
+Kawi: Kawi
+Lisu Supplement: Supplément lissou
+Tamil Supplement: Supplément tamoul
+Cuneiform: Cunéiforme
+Cuneiform Numbers and Punctuation: Ponctuation et nombres cunéiformes
+Early Dynastic Cuneiform: Cunéiforme proto-dynastique
+Archaic Cuneiform Numerals: Numéraux cunéiformes archaïques
+Cypro-Minoan: Chypro-minoen
+Egyptian Hieroglyphs: Hiéroglyphes égyptiens
+Egyptian Hieroglyph Format Controls: Caractères de formatage des hiéroglyphes égyptiens
+Egyptian Hieroglyphs Extended-A: Hiéroglyphes égyptiens étendus A
+Anatolian Hieroglyphs: Hiéroglyphes anatoliens
+Gurung Khema: Gouroung khema
+Bamum Supplement: Supplément bamoum
+Mro: Mro
+Tangsa: Tangsa
+Bassa Vah: Vah bassa
+Pahawh Hmong: Pahawh hmong
+Kirat Rai: Kirat rai
+Medefaidrin: Médéfaïdrine
+Beria Erfe: Béria erfé
+Miao: Miao
+Ideographic Symbols and Punctuation: Symboles et ponctuation idéographiques
+Tangut: Tangoute
+Tangut Components: Composants tangoutes
+Khitan Small Script: Petite écriture khitane
+Tangut Supplement: Supplément tangoute
+Tangut Components Supplement: Supplément de composants tangoutes
+Jurchen: Jürchen
+Jurchen Radicals: Clés jürchen
+Kana Extended-B: Kana complémentaires B
+Kana Supplement: Supplément de kana
+Kana Extended-A: Kana complémentaires A
+Small Kana Extension: Supplément de petits kana
+Nushu: Nüshu
+Duployan: Sténographie Duployé
+Shorthand Format Controls: Formatage de sténographie
+Symbols for Legacy Computing Supplement: Supplément de symboles informatiques patrimoniaux
+Miscellaneous Symbols Supplement: Supplément de symboles divers
+Znamenny Musical Notation: Notation musicale znamenny
+Byzantine Musical Symbols: Symboles musicaux byzantins
+Musical Symbols: Symboles musicaux
+Ancient Greek Musical Notation: Notation musicale grecque ancienne
+Musical Symbols Supplement: Supplément de symboles musicaux
+Kaktovik Numerals: Chiffres de Kaktovik
+Mayan Numerals: Chiffres mayas
+Tai Xuan Jing Symbols: Symboles du Classique du mystère suprême
+Counting Rod Numerals: Barres numérales
+Mathematical Alphanumeric Symbols: Symboles mathématiques alphanumériques
+Sutton SignWriting: SignWriting de Sutton
+Miscellaneous Symbols and Arrows Extended: Supplément de divers symboles et flèches
+Latin Extended-G: Latin étendu G
+Glagolitic Supplement: Supplément glagolitique
+Cyrillic Extended-D: Cyrillique étendu D
+Nyiakeng Puachue Hmong: Nyiakeng puachue hmong
+Toto: Toto
+Wancho: Wantcho
+Nag Mundari: Nag mundari
+Ol Onal: Ol onal
+Tai Yo: Taï-yo
+Ethiopic Extended-B: Éthiopien étendu B
+Mende Kikakui: Mendé kikakui
+Adlam: Adlam
+Indic Siyaq Numbers: Nombres siyaq indiens
+Ottoman Siyaq Numbers: Nombres siyaq ottomans
+Arabic Mathematical Alphabetic Symbols: Symboles mathématiques alphabétiques arabes
+Mahjong Tiles: Tuiles de majong
+Domino Tiles: Dominos
+Playing Cards: Cartes à jouer
+Enclosed Alphanumeric Supplement: Supplément de symboles alphanumériques délimités
+Enclosed Ideographic Supplement: Supplément d’idéogrammes délimités
+Miscellaneous Symbols and Pictographs: Divers symboles et pictogrammes
+Emoticons: Émoticônes
+Ornamental Dingbats: Casseau ornemental
+Transport and Map Symbols: Symboles cartographiques ou liés au transport
+Alchemical Symbols: Symboles alchimiques
+Geometric Shapes Extended: Supplément de formes géométriques
+Supplemental Arrows-C: Supplément C de flèches
+Supplemental Symbols and Pictographs: Supplément de symboles et de pictogrammes
+Chess Symbols: Symboles des échecs
+Symbols and Pictographs Extended-A: Symboles et pictogrammes complémentaires A
+Symbols for Legacy Computing: Symboles informatiques patrimoniaux
+CJK Unified Ideographs Extension B: Supplément B aux idéogrammes unifiés CJC
+CJK Unified Ideographs Extension C: Supplément C aux idéogrammes unifiés CJC
+CJK Unified Ideographs Extension D: Supplément D aux idéogrammes unifiés CJC
+CJK Unified Ideographs Extension E: Supplément E aux idéogrammes unifiés CJC
+CJK Unified Ideographs Extension F: Supplément F aux idéogrammes unifiés CJC
+CJK Unified Ideographs Extension I: Supplément I aux idéogrammes unifiés CJC
+CJK Compatibility Ideographs Supplement: Supplément aux idéogrammes de compatibilité CJC
+CJK Unified Ideographs Extension G: Supplément G aux idéogrammes unifiés CJC
+CJK Unified Ideographs Extension H: Supplément H aux idéogrammes unifiés CJC
+CJK Unified Ideographs Extension J: Supplément J aux idéogrammes unifiés CJC
+Seal: Petit sigillaire
+Tags: Étiquettes
+Variation Selectors Supplement: Supplément de sélecteurs de variante
+Supplementary Private Use Area-A: Zone supplémentaire A à usage privé
+Supplementary Private Use Area-B: Zone supplémentaire B à usage privé
