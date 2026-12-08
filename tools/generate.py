@@ -60,7 +60,7 @@ def main() -> None:
             file.write(f'# Unicode: {unicode_version}\n')
             file.write(f'# {language}\n\n')
             for block_name in block_names:
-                localized_name = translation.get(block_name, None)
+                localized_name = translation.get(block_name)
                 if localized_name is None:
                     file.write(f'# TODO # {block_name}:\n')
                 else:
