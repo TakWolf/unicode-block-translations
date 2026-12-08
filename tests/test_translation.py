@@ -1,4 +1,7 @@
+from unittest.mock import Mock, call
+
 import pytest
+from pytest import MonkeyPatch
 
 import unicode_block_translations
 
@@ -83,3 +86,30 @@ def test_no_translation() -> None:
 
     assert unicode_block_translations.translate('Basic Latin', 'no-language') is None
     assert unicode_block_translations.translate('Basic Latin', 'no-language', 'Default Block Name') == 'Default Block Name'
+
+
+def test_translation_cache(monkeypatch: MonkeyPatch) -> None:
+    translations_dir = Mock(wraps=unicode_block_translations._TRANSLATIONS_DIR)
+    monkeypatch.setattr(unicode_block_translations, '_TRANSLATIONS_DIR', translations_dir)
+    unicode_block_translations._load_translation.cache_clear()
+    try:
+        assert unicode_block_translations.translate('BasicLatin', 'zh') == '基本拉丁字母'
+        assert unicode_block_translations.translate('Lao', 'zh-cn') == '老挝文'
+        assert unicode_block_translations.translate('Basic Latin', 'zh-Hans') == '基本拉丁字母'
+        translations_dir.joinpath.assert_called_once_with('zh-CN.txt')
+
+        assert unicode_block_translations.translate('Lao', 'en-US') == 'Lao'
+        assert unicode_block_translations.translate('Lao', 'en-GB') == 'Lao'
+        assert unicode_block_translations.translate('Lao', 'zh-HK') == '老撾文'
+        assert unicode_block_translations.translate('Lao', 'zh-TW') == '寮文'
+        assert unicode_block_translations.translate('Not A Block Name', 'zh', 'first') == 'first'
+        assert unicode_block_translations.translate('Not A Block Name', 'zh', 'second') == 'second'
+        assert unicode_block_translations.translate('Basic Latin', 'no-language', 'default') == 'default'
+        assert translations_dir.joinpath.call_args_list == [
+            call('zh-CN.txt'),
+            call('en.txt'),
+            call('zh-HK.txt'),
+            call('zh-TW.txt'),
+        ]
+    finally:
+        unicode_block_translations._load_translation.cache_clear()

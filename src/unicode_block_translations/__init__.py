@@ -1,3 +1,4 @@
+import functools
 from importlib import resources
 
 import langcodes
@@ -5,8 +6,6 @@ import langcodes
 from unicode_block_translations.meta import UNICODE_VERSION, SUPPORTED_LANGUAGES
 
 _TRANSLATIONS_DIR = resources.files(__package__).joinpath('translations')
-
-_translations = {}
 
 
 def _normalize_block_name(name: str) -> str:
@@ -26,6 +25,11 @@ def _parse_translation(text: str) -> dict[str, str]:
     return translation
 
 
+@functools.cache
+def _load_translation(language: str) -> dict[str, str]:
+    return _parse_translation(_TRANSLATIONS_DIR.joinpath(f'{language}.txt').read_text('utf-8'))
+
+
 def translate(
         block_name: str,
         language: str,
@@ -36,9 +40,5 @@ def translate(
     if closest_language is None:
         return default
 
-    if closest_language in _translations:
-        translation = _translations[closest_language]
-    else:
-        translation = _parse_translation(_TRANSLATIONS_DIR.joinpath(f'{closest_language}.txt').read_text('utf-8'))
-        _translations[closest_language] = translation
+    translation = _load_translation(closest_language)
     return translation.get(_normalize_block_name(block_name), default)
